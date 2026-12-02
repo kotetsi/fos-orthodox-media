@@ -17,11 +17,13 @@
 
 Άνοιξε το `index.html` σε browser. Δεν απαιτείται build ή εγκατάσταση πακέτων.
 
-## GitHub Pages
+## Έλεγχοι και δημοσίευση
 
-1. Στο repository άνοιξε **Settings → Pages** και επίλεξε **GitHub Actions** ως Build and deployment source.
-2. Κάνε push στο `main`. Το workflow ελέγχει τα απαιτούμενα αρχεία και δημοσιεύει το site.
-3. Στο `index.html`, αντικατάστησε το `https://example.com/` στο canonical link με το τελικό URL.
+- Σε κάθε push στο `main` και σε pull request, το GitHub Actions ελέγχει τα βασικά αρχεία και metadata.
+- Η δημοσίευση τρέχει μόνο χειροκίνητα (`workflow_dispatch`), αφού ενεργοποιηθεί το GitHub Pages και επιλεγεί το **GitHub Actions** στις ρυθμίσεις Pages.
+- Το repository είναι ιδιωτικό και το GitHub εμφανίζει ότι απαιτείται αναβάθμιση πλάνου ή αλλαγή ορατότητας για να ενεργοποιηθεί το Pages. Κρατάμε το repository ιδιωτικό.
+- Όταν επιτραπεί η δημοσίευση, το GitHub Pages από ιδιωτικό repository είναι δημόσια προσβάσιμο, εκτός αν υπάρχει ειδική ρύθμιση GitHub Enterprise.
+- Πριν τη δημοσίευση, αντικατάστησε το `https://example.com/` στο canonical link του `index.html` με το τελικό URL.
 
 ## Δομή
 
