@@ -1,0 +1,56 @@
+name: Prepare social publishing pack
+on:
+  workflow_dispatch:
+    inputs:
+      title:
+        description: "Τίτλος δημοσίευσης"
+        required: true
+        type: string
+      section:
+        description: "Θεματική ενότητα"
+        required: true
+        type: choice
+        options: [saints, prayers, faith, tradition, calendar, videos]
+      article_markdown:
+        description: "Επικολλήστε το ελεγμένο άρθρο (τουλάχιστον 300 χαρακτήρες)"
+        required: true
+        type: string
+      video_url:
+        description: "Προαιρετικό δημόσιο HTTPS URL βίντεο"
+        required: false
+        type: string
+      source_urls:
+        description: "URLs πηγών, ένα ανά γραμμή"
+        required: false
+        type: string
+      scheduled_at:
+        description: "Προτεινόμενος χρόνος ISO 8601 με timezone, π.χ. 2026-12-03T18:00:00+02:00"
+        required: false
+        type: string
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Generate platform-specific social copy
+        run: node scripts/build-social-pack.mjs
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+          POST_TITLE: ${{ inputs.title }}
+          SECTION: ${{ inputs.section }}
+          ARTICLE_MARKDOWN: ${{ inputs.article_markdown }}
+          VIDEO_URL: ${{ inputs.video_url }}
+          SOURCE_URLS: ${{ inputs.source_urls }}
+          SCHEDULED_AT: ${{ inputs.scheduled_at }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fos-social-publishing-pack
+          path: output/social-pack/
+          if-no-files-found: error
+          retention-days: 14
