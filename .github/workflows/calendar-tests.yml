@@ -1,0 +1,32 @@
+name: Kandili calendar tests
+
+on:
+  push:
+    branches:
+      - main
+      - "feature/**"
+    paths:
+      - "calendar/**"
+      - ".github/workflows/calendar-tests.yml"
+  pull_request:
+    branches:
+      - main
+      - "feature/**"
+    paths:
+      - "calendar/**"
+      - ".github/workflows/calendar-tests.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-calendar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run Orthodox calendar tests
+        run: node --test calendar/orthodox-calendar.test.mjs
