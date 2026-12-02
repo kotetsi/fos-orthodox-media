@@ -24,3 +24,9 @@ Manual workflow που δημιουργεί ελληνικά προσχέδια 
 
 ## Video Factory
 Manual workflow που μετατρέπει ελεγμένο άρθρο σε storyboard, voiceover, SRT υπότιτλους και production plan. Δεν παράγει ακόμη MP4 ή social publishing. Setup: agents/video/README.md.
+
+## Social Publishing
+- Manual workflow prepares platform-specific copy for Facebook, Instagram, TikTok and YouTube Shorts.
+- Exports Markdown, JSON and a CSV publishing queue.
+- All posts require human approval; no platform is contacted and nothing is auto-published.
+- Setup: agents/social/README.md.
