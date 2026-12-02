@@ -1,4 +1,77 @@
 {
   "schema_version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "apostoliki-alphabetical-name-calendar",
+      "title": "Αλφαβητικό εορτολόγιο",
+      "publisher": "Αποστολική Διακονία της Εκκλησίας της Ελλάδος",
+      "url": "https://apostoliki-diakonia.gr/eortologio-agion/alfavitiko-eortologio/",
+      "type": "official_name_calendar",
+      "accessed_at": "2026-12-03",
+      "rights_note": "Χρησιμοποιείται ως πηγή διασταύρωσης ονομαστικών ημερομηνιών. Η αναφορά της πηγής δεν παρέχει άδεια αναδημοσίευσης του κειμένου."
+    },
+    {
+      "id": "apostoliki-january-calendar",
+      "title": "Εορτολόγιο Ιανουαρίου",
+      "publisher": "Αποστολική Διακονία της Εκκλησίας της Ελλάδος",
+      "url": "https://apostoliki-diakonia.gr/eortologio/january/",
+      "type": "official_daily_synaxarion",
+      "accessed_at": "2026-12-03",
+      "rights_note": "Πηγή διασταύρωσης ημερήσιων μνημών· όχι άδεια αναδημοσίευσης."
+    },
+    {
+      "id": "apostoliki-april-calendar",
+      "title": "Εορτολόγιο Απριλίου",
+      "publisher": "Αποστολική Διακονία της Εκκλησίας της Ελλάδος",
+      "url": "https://apostoliki-diakonia.gr/eortologio/april/",
+      "type": "official_daily_synaxarion",
+      "accessed_at": "2026-12-03",
+      "rights_note": "Πηγή διασταύρωσης ημερήσιων μνημών· όχι άδεια αναδημοσίευσης."
+    },
+    {
+      "id": "apostoliki-may-calendar",
+      "title": "Εορτολόγιο Μαΐου",
+      "publisher": "Αποστολική Διακονία της Εκκλησίας της Ελλάδος",
+      "url": "https://apostoliki-diakonia.gr/eortologio/may/",
+      "type": "official_daily_synaxarion",
+      "accessed_at": "2026-12-03",
+      "rights_note": "Πηγή διασταύρωσης ημερήσιων μνημών· όχι άδεια αναδημοσίευσης."
+    },
+    {
+      "id": "apostoliki-july-calendar",
+      "title": "Εορτολόγιο Ιουλίου",
+      "publisher": "Αποστολική Διακονία της Εκκλησίας της Ελλάδος",
+      "url": "https://apostoliki-diakonia.gr/eortologio/july/",
+      "type": "official_daily_synaxarion",
+      "accessed_at": "2026-12-03",
+      "rights_note": "Πηγή διασταύρωσης ημερήσιων μνημών· όχι άδεια αναδημοσίευσης."
+    },
+    {
+      "id": "apostoliki-october-calendar",
+      "title": "Εορτολόγιο Οκτωβρίου",
+      "publisher": "Αποστολική Διακονία της Εκκλησίας της Ελλάδος",
+      "url": "https://apostoliki-diakonia.gr/eortologio/october/",
+      "type": "official_daily_synaxarion",
+      "accessed_at": "2026-12-03",
+      "rights_note": "Πηγή διασταύρωσης ημερήσιων μνημών· όχι άδεια αναδημοσίευσης."
+    },
+    {
+      "id": "apostoliki-november-calendar",
+      "title": "Εορτολόγιο Νοεμβρίου",
+      "publisher": "Αποστολική Διακονία της Εκκλησίας της Ελλάδος",
+      "url": "https://apostoliki-diakonia.gr/eortologio/november/",
+      "type": "official_daily_synaxarion",
+      "accessed_at": "2026-12-03",
+      "rights_note": "Πηγή διασταύρωσης ημερήσιων μνημών· όχι άδεια αναδημοσίευσης."
+    },
+    {
+      "id": "apostoliki-december-calendar",
+      "title": "Εορτολόγιο Δεκεμβρίου",
+      "publisher": "Αποστολική Διακονία της Εκκλησίας της Ελλάδος",
+      "url": "https://apostoliki-diakonia.gr/eortologio/december/",
+      "type": "official_daily_synaxarion",
+      "accessed_at": "2026-12-03",
+      "rights_note": "Πηγή διασταύρωσης ημερήσιων μνημών· όχι άδεια αναδημοσίευσης."
+    }
+  ]
 }

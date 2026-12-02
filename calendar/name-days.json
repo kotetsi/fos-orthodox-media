@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "calendar_standard": "Church of Greece — New Calendar",
+  "items": [
+    {
+      "id": "georgios",
+      "slug": "georgios",
+      "name": "Γεώργιος",
+      "name_variants": [],
+      "observances": [
+        {
+          "date": "04-23",
+          "saint_or_feast": "Μνήμη Αγίου Μεγαλομάρτυρος Γεωργίου του Τροπαιοφόρου",
+          "calendar_type": "fixed",
+          "source_ids": [
+            "apostoliki-alphabetical-name-calendar",
+            "apostoliki-april-calendar"
+          ]
+        }
+      ],
+      "status": "source_checked"
+    },
+    {
+      "id": "markella",
+      "slug": "markella",
+      "name": "Μαρκέλλα",
+      "name_variants": [],
+      "observances": [
+        {
+          "date": "07-22",
+          "saint_or_feast": "Μνήμη Μαρίας Μαγδαληνής και Μαρκέλλης Οσιομάρτυρος",
+          "calendar_type": "fixed",
+          "source_ids": [
+            "apostoliki-alphabetical-name-calendar",
+            "apostoliki-july-calendar"
+          ]
+        }
+      ],
+      "status": "source_checked"
+    },
+    {
+      "id": "aikaterini",
+      "slug": "aikaterini",
+      "name": "Αικατερίνη",
+      "name_variants": [],
+      "observances": [
+        {
+          "date": "11-25",
+          "saint_or_feast": "Μνήμη Αγίας Μεγαλομάρτυρος Αικατερίνης",
+          "calendar_type": "fixed",
+          "source_ids": [
+            "apostoliki-alphabetical-name-calendar",
+            "apostoliki-november-calendar"
+          ]
+        }
+      ],
+      "status": "source_checked"
+    },
+    {
+      "id": "nikolaos",
+      "slug": "nikolaos",
+      "name": "Νικόλαος",
+      "name_variants": [],
+      "observances": [
+        {
+          "date": "12-06",
+          "saint_or_feast": "Μνήμη Αγίου Νικολάου, Αρχιεπισκόπου Μύρων",
+          "calendar_type": "fixed",
+          "source_ids": [
+            "apostoliki-alphabetical-name-calendar",
+            "apostoliki-december-calendar"
+          ]
+        }
+      ],
+      "status": "source_checked"
+    },
+    {
+      "id": "konstantinos",
+      "slug": "konstantinos",
+      "name": "Κωνσταντίνος",
+      "name_variants": [],
+      "observances": [
+        {
+          "date": "05-21",
+          "saint_or_feast": "Μνήμη Αγίων Κωνσταντίνου του Μεγάλου και Ελένης των Ισαποστόλων",
+          "calendar_type": "fixed",
+          "source_ids": [
+            "apostoliki-alphabetical-name-calendar",
+            "apostoliki-may-calendar"
+          ]
+        }
+      ],
+      "status": "source_checked"
+    },
+    {
+      "id": "dimitrios",
+      "slug": "dimitrios",
+      "name": "Δημήτριος",
+      "name_variants": [],
+      "observances": [
+        {
+          "date": "10-26",
+          "saint_or_feast": "Μνήμη Αγίου Δημητρίου του Μυροβλύτου",
+          "calendar_type": "fixed",
+          "source_ids": [
+            "apostoliki-alphabetical-name-calendar",
+            "apostoliki-october-calendar"
+          ]
+        }
+      ],
+      "status": "source_checked"
+    },
+    {
+      "id": "vasileios",
+      "slug": "vasileios",
+      "name": "Βασίλειος",
+      "name_variants": [],
+      "observances": [
+        {
+          "date": "01-01",
+          "saint_or_feast": "Μνήμη Αγίου Βασιλείου του Μεγάλου και Περιτομή του Κυρίου",
+          "calendar_type": "fixed",
+          "source_ids": [
+            "apostoliki-alphabetical-name-calendar",
+            "apostoliki-january-calendar"
+          ]
+        }
+      ],
+      "status": "source_checked"
+    }
+  ]
+}
