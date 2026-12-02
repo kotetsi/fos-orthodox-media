@@ -20,10 +20,9 @@
 ## Έλεγχοι και δημοσίευση
 
 - Σε κάθε push στο `main` και σε pull request, το GitHub Actions ελέγχει τα βασικά αρχεία και metadata.
-- Η δημοσίευση τρέχει μόνο χειροκίνητα (`workflow_dispatch`), αφού ενεργοποιηθεί το GitHub Pages και επιλεγεί το **GitHub Actions** στις ρυθμίσεις Pages.
-- Το repository είναι ιδιωτικό και το GitHub εμφανίζει ότι απαιτείται αναβάθμιση πλάνου ή αλλαγή ορατότητας για να ενεργοποιηθεί το Pages. Κρατάμε το repository ιδιωτικό.
-- Όταν επιτραπεί η δημοσίευση, το GitHub Pages από ιδιωτικό repository είναι δημόσια προσβάσιμο, εκτός αν υπάρχει ειδική ρύθμιση GitHub Enterprise.
-- Πριν τη δημοσίευση, αντικατάστησε το `https://example.com/` στο canonical link του `index.html` με το τελικό URL.
+- Η δημοσίευση τρέχει μόνο χειροκίνητα (`workflow_dispatch`). Η πηγή GitHub Pages έχει ρυθμιστεί σε **GitHub Actions**.
+- Το repository και η ιστοσελίδα είναι δημόσια. Η διεύθυνση του site είναι `https://kotetsi.github.io/fos-orthodox-media/`.
+- Το canonical link του `index.html` δείχνει στην παραπάνω διεύθυνση. Αν συνδεθεί μελλοντικά domain, ενημέρωσέ το.
 
 ## Δομή
 
