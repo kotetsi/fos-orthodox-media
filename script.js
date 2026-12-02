@@ -34,7 +34,7 @@ const searchStatus = document.querySelector('#search-status');
 const searchEmpty = document.querySelector('#search-empty');
 
 function normalizeGreek(value) {
-  return value.toLocaleLowerCase('el-GR').normalize('NFD').replace(/[\\u0300-\\u036f]/g, '');
+  return value.toLocaleLowerCase('el-GR').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 }
 
 searchInput.addEventListener('input', () => {
