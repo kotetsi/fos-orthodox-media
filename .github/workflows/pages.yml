@@ -26,8 +26,8 @@ jobs:
           grep -q 'id="main"' index.html
 
   deploy:
-    # Keep deployment manual while Pages is unavailable for this private repo.
-    if: github.event_name == 'workflow_dispatch'
+    # Deploy pushes to main and manual runs, but never pull requests.
+    if: github.event_name != 'pull_request'
     needs: check
     runs-on: ubuntu-latest
     permissions:
