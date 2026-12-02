@@ -1,0 +1,41 @@
+name: Generate editorial draft
+on:
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "Θέμα άρθρου στα ελληνικά"
+        required: true
+        type: string
+      section:
+        description: "Θεματική ενότητα"
+        required: true
+        type: choice
+        options: [saints, prayers, faith, tradition, calendar, videos]
+      source_urls:
+        description: "Προαιρετικά URLs, ένα ανά γραμμή"
+        required: false
+        type: string
+permissions:
+  contents: read
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Generate sourced draft
+        run: node scripts/draft-article.mjs
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+          TOPIC: ${{ inputs.topic }}
+          SECTION: ${{ inputs.section }}
+          SOURCE_URLS: ${{ inputs.source_urls }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fos-editorial-draft
+          path: output/
+          if-no-files-found: error
+          retention-days: 14
