@@ -1,0 +1,139 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kotetsi.github.io/fos-orthodox-media/content/schema/article.schema.json",
+  "title": "FOS Article",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "slug",
+    "title",
+    "section",
+    "status",
+    "summary",
+    "body_md",
+    "source_ids",
+    "reviewer",
+    "published_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 5
+    },
+    "section": {
+      "enum": [
+        "saints",
+        "prayers",
+        "faith",
+        "tradition",
+        "calendar",
+        "videos"
+      ]
+    },
+    "status": {
+      "enum": [
+        "idea",
+        "research",
+        "draft",
+        "review",
+        "approved",
+        "published",
+        "archived"
+      ]
+    },
+    "summary": {
+      "type": "string"
+    },
+    "body_md": {
+      "type": "string"
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "reviewer": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "published_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": []
+    },
+    "seo_title": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "seo_description": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "published"
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "properties": {
+          "source_ids": {
+            "minItems": 1
+          },
+          "reviewer": {
+            "type": "string",
+            "minLength": 2
+          },
+          "published_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "body_md": {
+            "minLength": 100
+          }
+        }
+      }
+    }
+  ]
+}
