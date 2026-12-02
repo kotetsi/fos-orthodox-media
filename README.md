@@ -7,7 +7,6 @@
 - Αυτόνομες σελίδες για Αγίους, Προσευχές, Πίστη, Παράδοση, Ημερολόγιο και Βίντεο.
 - Κοινό responsive stylesheet, βασικά SEO και Open Graph metadata.
 - Συντακτική πολιτική και σαφής επισήμανση περιεχομένου που δεν έχει ακόμη τεκμηριωθεί.
-- GitHub Actions για βασικούς ελέγχους και αυτόματη δημοσίευση στο GitHub Pages.
 
 ## Website
 https://kotetsi.github.io/fos-orthodox-media/
@@ -18,7 +17,10 @@ https://kotetsi.github.io/fos-orthodox-media/
 Το «ΦΩΣ» παραμένει προσωρινή ονομασία μέχρι τον έλεγχο domain και εμπορικής χρήσης.
 
 ## Content database
-- Version-controlled JSON content catalogue in `content/data/`.
-- JSON Schema for article records in `content/schema/article.schema.json`.
-- Validation script prevents duplicate slugs, invalid statuses and publication without sources and human approval.
-- New content starts as `idea`, `research`, `draft` or `review`; only approved, sourced records may be published.
+Version-controlled JSON catalogue, JSON Schema και validator. Η δημοσίευση απαιτεί πηγές και ανθρώπινη έγκριση.
+
+## AI Editorial Agent
+Manual workflow που δημιουργεί ελληνικά προσχέδια με αναφορές πηγών. Δεν κάνει commit ή publish. Setup: agents/editorial/README.md.
+
+## Video Factory
+Manual workflow που μετατρέπει ελεγμένο άρθρο σε storyboard, voiceover, SRT υπότιτλους και production plan. Δεν παράγει ακόμη MP4 ή social publishing. Setup: agents/video/README.md.
