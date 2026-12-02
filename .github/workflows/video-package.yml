@@ -1,0 +1,52 @@
+name: Create video production package
+on:
+  workflow_dispatch:
+    inputs:
+      title:
+        description: "Τίτλος βίντεο"
+        required: true
+        type: string
+      section:
+        description: "Θεματική ενότητα"
+        required: true
+        type: choice
+        options: [saints, prayers, faith, tradition, calendar, videos]
+      format:
+        description: "Κάθετη μορφή"
+        required: true
+        type: choice
+        options: [reel, short, story]
+      article_markdown:
+        description: "Επικολλήστε ελεγμένο άρθρο (τουλάχιστον 300 χαρακτήρες)"
+        required: true
+        type: string
+      source_urls:
+        description: "URLs πηγών, ένα ανά γραμμή"
+        required: false
+        type: string
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Generate storyboard, voiceover and subtitles
+        run: node scripts/create-video-package.mjs
+        env:
+          OPENAI_API_KEY: \${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: \${{ vars.OPENAI_MODEL }}
+          VIDEO_TITLE: \${{ inputs.title }}
+          SECTION: \${{ inputs.section }}
+          VIDEO_FORMAT: \${{ inputs.format }}
+          ARTICLE_MARKDOWN: \${{ inputs.article_markdown }}
+          SOURCE_URLS: \${{ inputs.source_urls }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fos-video-production-package
+          path: output/video-package/
+          if-no-files-found: error
+          retention-days: 14
