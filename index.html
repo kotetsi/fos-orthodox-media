@@ -12,8 +12,8 @@
   <title>ΦΩΣ — Η Ορθοδοξία στην καθημερινότητά μας</title>
   <link rel="canonical" href="https://kotetsi.github.io/fos-orthodox-media/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%2335251d'/%3E%3Cpath d='M32 13v38M19 26h26' stroke='%23c99a63' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css?v=2">
-  <script src="script.js?v=2" defer></script>
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script src="script.js?v=3" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Μετάβαση στο περιεχόμενο</a>
@@ -58,12 +58,14 @@
 
     <section class="discover page-wrap" id="discover" aria-labelledby="discover-title">
       <div class="section-heading"><div><p class="eyebrow">Περιεχόμενο για την καθημερινότητα</p><h2 id="discover-title">Ανακάλυψε το <em>ΦΩΣ</em></h2></div><p>Μικρές διαδρομές στην πίστη και την παράδοση — με φροντίδα, σαφήνεια και σεβασμό στις πηγές.</p></div>
-      <div class="card-grid">
-        <article class="topic-card card-saints" id="agioi"><div class="card-top"><span class="card-number">01</span><span class="card-symbol" aria-hidden="true">✣</span></div><div><p class="card-kicker">Πρόσωπα &amp; βίοι</p><h3>Άγιοι</h3><p>Γνωριμία με τη ζωή και την παρακαταθήκη των Αγίων, με αναφορές σε διαθέσιμες πηγές.</p><a href="#agioi" class="card-link" aria-label="Περισσότερα για τους Αγίους">Εξερεύνησε <span aria-hidden="true">↗</span></a></div></article>
-        <article class="topic-card card-prayer" id="prosefxes"><div class="card-top"><span class="card-number">02</span><span class="card-symbol" aria-hidden="true">◌</span></div><div><p class="card-kicker">Λόγος &amp; ησυχία</p><h3>Προσευχές</h3><p>Μια επιμελημένη βιβλιοθήκη προσευχών και υμνολογικών κειμένων με αναφορά προέλευσης.</p><a href="#prosefxes" class="card-link" aria-label="Περισσότερα για τις προσευχές">Εξερεύνησε <span aria-hidden="true">↗</span></a></div></article>
-        <article class="topic-card card-faith" id="pisti"><div class="card-top"><span class="card-number">03</span><span class="card-symbol" aria-hidden="true">✧</span></div><div><p class="card-kicker">Βασικές έννοιες</p><h3>Πίστη</h3><p>Επεξηγήσεις και εισαγωγικά κείμενα για την Ορθόδοξη πίστη, σε απλή γλώσσα.</p><a href="#pisti" class="card-link" aria-label="Περισσότερα για την πίστη">Εξερεύνησε <span aria-hidden="true">↗</span></a></div></article>
-        <article class="topic-card card-tradition" id="paradosi"><div class="card-top"><span class="card-number">04</span><span class="card-symbol" aria-hidden="true">⌂</span></div><div><p class="card-kicker">Τόποι &amp; μνήμη</p><h3>Παράδοση</h3><p>Ιστορίες, τόποι και έθιμα του Ορθόδοξου κόσμου, με ξεκάθαρες πηγές και πλαίσιο.</p><a href="#paradosi" class="card-link" aria-label="Περισσότερα για την παράδοση">Εξερεύνησε <span aria-hidden="true">↗</span></a></div></article>
+      <div class="section-search" role="search" aria-label="Αναζήτηση στις ενότητες"><label class="sr-only" for="section-search-input">Αναζήτησε στις θεματικές ενότητες</label><div class="search-control"><span aria-hidden="true">⌕</span><input id="section-search-input" type="search" placeholder="Αναζήτησε μια θεματική ενότητα" autocomplete="off" aria-controls="topic-grid"></div><p class="search-status" id="search-status" role="status" aria-live="polite">4 θεματικές ενότητες</p></div>
+      <div class="card-grid" id="topic-grid">
+        <article class="topic-card card-saints" id="agioi" data-search="άγιοι βίοι βιογραφίες συναξάρι εορτές"><div class="card-top"><span class="card-number">01</span><span class="card-symbol" aria-hidden="true">✣</span></div><div><p class="card-kicker">Πρόσωπα &amp; βίοι</p><h3>Άγιοι</h3><p>Γνωριμία με τη ζωή και την παρακαταθήκη των Αγίων, με αναφορές σε διαθέσιμες πηγές.</p><a href="#agioi" class="card-link" aria-label="Περισσότερα για τους Αγίους">Εξερεύνησε <span aria-hidden="true">↗</span></a></div></article>
+        <article class="topic-card card-prayer" id="prosefxes" data-search="προσευχές προσευχή ύμνοι υμνολογία"><div class="card-top"><span class="card-number">02</span><span class="card-symbol" aria-hidden="true">◌</span></div><div><p class="card-kicker">Λόγος &amp; ησυχία</p><h3>Προσευχές</h3><p>Μια επιμελημένη βιβλιοθήκη προσευχών και υμνολογικών κειμένων με αναφορά προέλευσης.</p><a href="#prosefxes" class="card-link" aria-label="Περισσότερα για τις προσευχές">Εξερεύνησε <span aria-hidden="true">↗</span></a></div></article>
+        <article class="topic-card card-faith" id="pisti" data-search="πίστη δόγμα λατρεία εκκλησία"><div class="card-top"><span class="card-number">03</span><span class="card-symbol" aria-hidden="true">✧</span></div><div><p class="card-kicker">Βασικές έννοιες</p><h3>Πίστη</h3><p>Επεξηγήσεις και εισαγωγικά κείμενα για την Ορθόδοξη πίστη, σε απλή γλώσσα.</p><a href="#pisti" class="card-link" aria-label="Περισσότερα για την πίστη">Εξερεύνησε <span aria-hidden="true">↗</span></a></div></article>
+        <article class="topic-card card-tradition" id="paradosi" data-search="παράδοση μοναστήρια προσκυνήματα έθιμα ιστορία"><div class="card-top"><span class="card-number">04</span><span class="card-symbol" aria-hidden="true">⌂</span></div><div><p class="card-kicker">Τόποι &amp; μνήμη</p><h3>Παράδοση</h3><p>Ιστορίες, τόποι και έθιμα του Ορθόδοξου κόσμου, με ξεκάθαρες πηγές και πλαίσιο.</p><a href="#paradosi" class="card-link" aria-label="Περισσότερα για την παράδοση">Εξερεύνησε <span aria-hidden="true">↗</span></a></div></article>
       </div>
+      <p class="search-empty" id="search-empty" hidden>Δεν βρέθηκε ενότητα με αυτόν τον όρο. Δοκίμασε άλλη λέξη.</p>
     </section>
 
     <section class="editorial page-wrap" aria-labelledby="editorial-title">
