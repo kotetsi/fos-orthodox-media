@@ -21,6 +21,11 @@ jobs:
           test -f styles.css
           test -f script.js
           test -f README.md
+          test -f content/data/articles.json
+          test -f content/data/sources.json
+          test -f content/schema/article.schema.json
+          test -f scripts/validate-content.mjs
+          node scripts/validate-content.mjs
           grep -q '<html lang="el">' index.html
           grep -q 'name="description"' index.html
           grep -q 'id="main"' index.html
