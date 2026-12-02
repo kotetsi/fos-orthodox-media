@@ -11,7 +11,7 @@
 - Βασικά SEO και Open Graph metadata.
 - Προσβάσιμα στοιχεία πλοήγησης, skip link και προσαρμογή σε reduced motion.
 - Καθαρά επισημασμένα ενδεικτικά κείμενα. Δεν περιλαμβάνονται θεολογικά αποφθέγματα ή μη επαληθευμένες παραπομπές.
-- GitHub Actions για βασικό έλεγχο και προαιρετικό GitHub Pages deployment.
+- GitHub Actions για βασικό έλεγχο σε push/pull request και αυτόματη δημοσίευση στο GitHub Pages σε push στο `main` ή χειροκίνητη εκτέλεση.
 
 ## Τοπική προεπισκόπηση
 
@@ -19,8 +19,8 @@
 
 ## Έλεγχοι και δημοσίευση
 
-- Σε κάθε push στο `main` και σε pull request, το GitHub Actions ελέγχει τα βασικά αρχεία και metadata.
-- Η δημοσίευση τρέχει μόνο χειροκίνητα (`workflow_dispatch`). Η πηγή GitHub Pages έχει ρυθμιστεί σε **GitHub Actions**.
+- Σε κάθε push στο `main` και σε pull request, το GitHub Actions ελέγχει τα βασικά αρχεία και τα metadata.
+- Σε push στο `main` ή σε χειροκίνητη εκτέλεση (`workflow_dispatch`), το GitHub Actions δημοσιεύει αυτόματα την τρέχουσα έκδοση. Η πηγή GitHub Pages είναι **GitHub Actions**.
 - Το repository και η ιστοσελίδα είναι δημόσια. Η διεύθυνση του site είναι `https://kotetsi.github.io/fos-orthodox-media/`.
 - Το canonical link του `index.html` δείχνει στην παραπάνω διεύθυνση. Αν συνδεθεί μελλοντικά domain, ενημέρωσέ το.
 
@@ -29,6 +29,8 @@
 ```text
 fos-orthodox-media/
 ├── .github/workflows/pages.yml
+├── content/
+│   └── editorial-plan.md
 ├── index.html
 ├── script.js
 ├── styles.css
