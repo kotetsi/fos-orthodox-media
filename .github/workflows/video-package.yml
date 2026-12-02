@@ -37,13 +37,13 @@ jobs:
       - name: Generate storyboard, voiceover and subtitles
         run: node scripts/create-video-package.mjs
         env:
-          OPENAI_API_KEY: \${{ secrets.OPENAI_API_KEY }}
-          OPENAI_MODEL: \${{ vars.OPENAI_MODEL }}
-          VIDEO_TITLE: \${{ inputs.title }}
-          SECTION: \${{ inputs.section }}
-          VIDEO_FORMAT: \${{ inputs.format }}
-          ARTICLE_MARKDOWN: \${{ inputs.article_markdown }}
-          SOURCE_URLS: \${{ inputs.source_urls }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+          VIDEO_TITLE: ${{ inputs.title }}
+          SECTION: ${{ inputs.section }}
+          VIDEO_FORMAT: ${{ inputs.format }}
+          ARTICLE_MARKDOWN: ${{ inputs.article_markdown }}
+          SOURCE_URLS: ${{ inputs.source_urls }}
       - uses: actions/upload-artifact@v4
         with:
           name: fos-video-production-package
