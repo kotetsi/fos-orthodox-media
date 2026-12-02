@@ -24,7 +24,7 @@ required:["duration_seconds","narration","on_screen_text","visual_direction"]}},
 production_notes:{type:"array",items:{type:"string"}},verification_checklist:{type:"array",items:{type:"string"}}},
 required:["hook","closing_line","cover_text","caption","hashtags","scenes","production_notes","verification_checklist"]};
 const input=["Τίτλος: "+title,"Ενότητα: "+section,"Μορφή: "+format+" (κάθετη 9:16)","Πηγές άρθρου:\n"+(sourceUrls.join("\n")||"Δεν δόθηκαν URLs."),"Δημιούργησε βίντεο 35–60 δευτερολέπτων, με 4–8 σκηνές. Κάθε σκηνή έχει αφήγηση, σύντομο κείμενο οθόνης και συγκεκριμένη οπτική οδηγία. Η αφήγηση να διαβάζεται φυσικά.","Κείμενο άρθρου:\n"+article].join("\n\n");
-const response=await fetch("https://api.openai.com/v1/responses",{method:"POST",headers:{Authorization:"Bearer "+apiKey,"Content-Type":"application/json"},body:JSON.stringify({model,instructions,input,tools:[{type:"web_search"}],text:{format:{type:"json_schema",name:"fos_video_package",strict:true,schema}},max_output_tokens:5000})});
+const response=await fetch("https://api.openai.com/v1/responses",{method:"POST",headers:{Authorization:"Bearer "+apiKey,"Content-Type":"application/json"},body:JSON.stringify({model,instructions,input,text:{format:{type:"json_schema",name:"fos_video_package",strict:true,schema}},max_output_tokens:5000})});
 const data=await response.json();
 if(!response.ok)throw new Error("OpenAI API "+response.status+": "+JSON.stringify(data.error||data));
 const outputText=(data.output||[]).filter(x=>x.type==="message").flatMap(x=>x.content||[]).filter(x=>x.type==="output_text").map(x=>x.text).join("\n");
