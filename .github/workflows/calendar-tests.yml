@@ -7,6 +7,7 @@ on:
       - "feature/**"
     paths:
       - "calendar/**"
+      - "content/data/sources.json"
       - ".github/workflows/calendar-tests.yml"
   pull_request:
     branches:
@@ -14,6 +15,7 @@ on:
       - "feature/**"
     paths:
       - "calendar/**"
+      - "content/data/sources.json"
       - ".github/workflows/calendar-tests.yml"
   workflow_dispatch:
 
@@ -28,5 +30,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Run Orthodox calendar tests
-        run: node --test calendar/orthodox-calendar.test.mjs
+      - name: Validate source-backed name-day catalogue
+        run: node calendar/validate-name-days.mjs
+      - name: Run calendar and name-day tests
+        run: node --test calendar/*.test.mjs
