@@ -18,7 +18,7 @@ const instructions="Είσαι παραγωγός σύντομων εκπαιδ�
 const schema={type:"object",additionalProperties:false,properties:{
 hook:{type:"string"},closing_line:{type:"string"},cover_text:{type:"string"},caption:{type:"string"},
 hashtags:{type:"array",items:{type:"string"}},
-scenes:{type:"array",minItems:4,maxItems:8,items:{type:"object",additionalProperties:false,properties:{
+scenes:{type:"array",items:{type:"object",additionalProperties:false,properties:{
 duration_seconds:{type:"integer"},narration:{type:"string"},on_screen_text:{type:"string"},visual_direction:{type:"string"}},
 required:["duration_seconds","narration","on_screen_text","visual_direction"]}},
 production_notes:{type:"array",items:{type:"string"}},verification_checklist:{type:"array",items:{type:"string"}}},
