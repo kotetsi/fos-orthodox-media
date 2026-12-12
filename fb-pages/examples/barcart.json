@@ -1,0 +1,5 @@
+{"page":"barcart","look":0,"scenes":[
+ {"type":"title","kicker":"Tonight's cocktail","title":"Negroni","sub":"Bitter · Built over ice · 3 ingredients"},
+ {"type":"list","kicker":"You'll need","items":["30 ml (1 oz) gin","30 ml (1 oz) Campari","30 ml (1 oz) sweet red vermouth"],"foot":"Garnish: half an orange slice"},
+ {"type":"steps","kicker":"How to make it","items":["Fill a chilled rocks glass with ice","Pour in all three","Stir gently","Add the orange slice"]},
+ {"type":"cta","title":"Equal parts.\nZero stress.","sub":"Save it for Friday night"}]}

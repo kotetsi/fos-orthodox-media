@@ -1,0 +1,5 @@
+{"page":"greece","look":0,"scenes":[
+ {"type":"title","kicker":"Greek word of the day","title":"Φιλοξενία","sub":"filoxenía"},
+ {"type":"text","kicker":"What it means","title":"“Love of the stranger”","body":["philos = friend, lover","xenos = stranger, guest"]},
+ {"type":"text","kicker":"In real life","body":["The coffee you didn't ask for.","The extra plate at the table.","The yiayia who won't let you leave."]},
+ {"type":"cta","title":"Who taught you\nphiloxenia?","sub":"Tag them below"}]}

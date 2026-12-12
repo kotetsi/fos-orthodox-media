@@ -1,0 +1,32 @@
+{
+ "pages": {
+  "barcart": {
+   "name": "Bar Cart Daily",
+   "time": "23:00",
+   "tz": "Europe/Athens",
+   "url": null,
+   "asset_id": null
+  },
+  "stoic": {
+   "name": "Greek Stoic Wisdom",
+   "time": "15:00",
+   "tz": "Europe/Athens",
+   "url": "https://www.facebook.com/greekstoicwisdom/",
+   "asset_id": null
+  },
+  "houston": {
+   "name": "Houston Hometown",
+   "time": "17:30",
+   "tz": "America/Chicago",
+   "url": null,
+   "asset_id": null
+  },
+  "greece": {
+   "name": "Greece Every Morning",
+   "time": "17:00",
+   "tz": "Europe/Athens",
+   "url": null,
+   "asset_id": null
+  }
+ }
+}
