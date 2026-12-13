@@ -55,6 +55,16 @@
    "scheduled": "2026-12-14 23:00 Athens",
    "invites": 0,
    "note": "IBA spec; invites 0: page has no reactions yet (0 followers)"
+  },
+  {
+   "date": "2026-12-14",
+   "page": "stoic",
+   "format": "Stoic exercise",
+   "look": 1,
+   "item": "Marcus Aurelius, Meditations 2.1 (morning reflection), tr. George Long — verified on Wikisource",
+   "scheduled": "2026-12-14 15:00 Athens",
+   "invites": 0,
+   "note": "first real stoic Reel; today's 15:00 slot had passed when run started (15:53); invites 0: page has only 2 profile/cover photo posts, no reactions"
   }
  ]
 }
