@@ -85,6 +85,16 @@
    "scheduled": "2026-12-14 17:30 Houston = 2026-12-15 01:30 Athens",
    "invites": 0,
    "note": "invites 0: page has 0 followers and no reactions on its posts yet"
+  },
+  {
+   "date": "2026-12-14",
+   "page": "greece",
+   "format": "Greek word of the day",
+   "look": 1,
+   "item": "Αλκυονίδες (halcyon days, αλκυών = kingfisher)",
+   "scheduled": "2026-12-14 17:00 Athens",
+   "invites": 0,
+   "note": "checked: Wiktionary (αλκυονίδες ημέρες, αλκυόνη) + LSJ/Middle Liddell (ἀλκυονίς, ἀλκυών); invites 0: no reactions on page posts yet; today's 17:00 slot skipped (run started 16:53)"
   }
  ]
 }
