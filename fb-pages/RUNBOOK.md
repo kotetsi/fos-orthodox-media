@@ -9,6 +9,7 @@ Each page has its own scheduled task. A run handles **only its own page** (the p
 | barcart | Bar Cart Daily | worldwide, English | 23:00 Athens | find via profile switcher |
 | stoic | Greek Stoic Wisdom | US, English | 15:00 Athens | https://www.facebook.com/greekstoicwisdom/ |
 | houston | Houston Hometown | Houston, English | 17:30 Houston time (= 01:30 Athens the next night) | find via profile switcher |
+| oneiro | Ονειροκρίτης Σήμερα (Greek!) | Greeks, same audience as Ζώδια Σήμερα | 08:30 Athens | not created yet — see «oneiro» section |
 | greece | Greece Every Morning | Greeks abroad, English | 17:00 Athens (photo posts at 08:00 are already scheduled to 8 Jan 2027, leave them alone) | find via profile switcher |
 
 Business Suite asset ids are filled in `pages.json` on the first run (see step 5). Never post to the wrong page: before every upload confirm the page name in the Business Suite header.
@@ -44,6 +45,15 @@ Formats (rotate): **Houston history fact** (two sources: Wikipedia + TSHA Handbo
 
 ### greece — Greece Every Morning
 Formats (rotate): **Greek word of the day** (Greek word + transliteration + meaning/etymology checked in two dictionaries, e.g. Wiktionary + Greek dictionary site) · **Today in Greece** (holiday / name day / saint: two sources such as eortologio.net + orthodoxianewsagency.gr) · **Place** (one island/village with 2–3 verified facts) · **Greek phrase** for the diaspora (how to say it, when it's used). Keep it warm, nostalgic, diaspora-friendly. Example `examples/greece.json`. Hashtags: #greece #greek #greeksabroad #learngreek.
+
+### oneiro — Ονειροκρίτης Σήμερα (στα ελληνικά)
+Ο Νίκος ενέκρινε στις 13/12/2026: νέα σελίδα «Ονειροκρίτης Σήμερα» + ενότητα ονειροκρίτη στο zodiasimera.com (https://zodiasimera.com/oneirokritis/, 102 όνειρα στο repo kotetsi/zodiasimera, src/content/dreams/*.js).
+- **Η σελίδα δεν έχει ανοίξει ακόμα** (13/12 το Facebook είπε «πάρα πολλές Σελίδες πρόσφατα»). Κάθε run, αν δεν υπάρχει προφίλ με αυτό το όνομα στον επιλογέα προφίλ: ως «Nikos Tsibl» (προσωπικό προφίλ) → https://www.facebook.com/pages/create → όνομα «Ονειροκρίτης Σήμερα», κατηγορία «Ψυχαγωγικός ιστότοπος» → «Δημιουργήστε μια Σελίδα». ΜΙΑ προσπάθεια τη μέρα· αν ξαναβγεί το μήνυμα ορίου, μην επιμείνεις: ανέφερέ το και σταμάτα (αύριο ξανά). Μόλις ανοίξει: βιογραφικό «Τι ονειρεύτηκες απόψε; Κάθε πρωί ένα όνειρο και τι σημαίνει, από τη λαϊκή παράδοση ως τη σύγχρονη ματιά.», ιστότοπος https://zodiasimera.com/oneirokritis/, εικόνα προφίλ και εξώφυλλο (σκούρο μωβ/νυχτερινό με χρυσό μισοφέγγαρο και «Ονειροκρίτης Σήμερα», φτιαγμένα με canvas μέσα στη σελίδα και DataTransfer στο file input, όπως έγινε στο Red Madness). Γράψε το URL/asset id στο pages.json.
+- **Reel κάθε μέρα 08:30** (ώρα που ο κόσμος θυμάται το όνειρο). Διάλεξε όνειρο από τα src/content/dreams του zodiasimera που δεν χρησιμοποιήθηκε τις τελευταίες 60 μέρες· προτίμησε λέξεις που ζήτησαν σε σχόλια. Το κείμενο του Reel βγαίνει ΜΟΝΟ από το κείμενο της σελίδας του ονείρου (μην προσθέτεις νέους ισχυρισμούς). Μορφές (εναλλάξ): «Ονειρεύτηκες Χ;» (όπως examples/oneiro.json) · «3 όνειρα που βλέπουμε όλοι» · «Η παράδοση λέει… ανάποδα» (κλάμα → γέλιο κ.λπ.) · «Τι σημαίνει όταν…» για μία συγκεκριμένη περίπτωση.
+- Λεζάντα: ερώτηση («Τι ονειρεύτηκες απόψε; Γράψε μία λέξη 👇») + 1 γραμμή + #ονειροκρίτης #όνειρα #τισημαίνει. Αμέσως μόλις δημοσιευτεί (ή στο επόμενο run, αν ήταν προγραμματισμένο) σχόλιο της σελίδας με link: https://zodiasimera.com/oneirokritis/<slug>/?utm_source=facebook&utm_medium=reel&utm_campaign=oneiro
+- **Μεγάλωμα του site**: σε κάθε run πρόσθεσε 3 νέα όνειρα στο zodiasimera (add_repo kotetsi/zodiasimera push· σωστό αρχείο κατηγορίας, ίδια μορφή, μοναδικό λατινικό slug, φυσικά ελληνικά, λαϊκή παράδοση + σύγχρονη ανάγνωση, ποτέ ιατρικές/οικονομικές συμβουλές, όλα τα related να υπάρχουν). Προτεραιότητα: λέξεις από σχόλια της σελίδας και από Google Trends «ονειροκρίτης». Έλεγχος `node scripts/check-seo.mjs` πριν το push· commit «Ονειροκρίτης: +3 όνειρα (<λέξεις>)».
+- **Ώθηση από το Ζώδια Σήμερα**: Τετάρτη και Κυριακή, τις πρώτες 4 εβδομάδες (έως 10/1/2027), κοινοποίησε ως «Ζώδια Σήμερα» το πιο πρόσφατο Reel του Ονειροκρίτη με μία γραμμή («Τι ονειρεύτηκες απόψε; Ακολούθησε τον Ονειροκρίτη Σήμερα 👇»). Μόνο αυτό, τίποτε άλλο στο Ζώδια Σήμερα.
+- Προσκλήσεις όπως όλες οι σελίδες (έως 50/μέρα).
 
 ## Every day (each page's task), for TOMORROW's Reel
 1. Clone, read this file, `pages.json` and `posted.json`. If tomorrow's Reel for this page is already in posted.json as scheduled, only do step 6–8. If nothing is scheduled for TODAY and today's slot is still at least 1 hour away, make and schedule today's Reel first (then tomorrow's).

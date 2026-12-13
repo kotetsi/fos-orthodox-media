@@ -27,6 +27,14 @@
    "tz": "Europe/Athens",
    "url": null,
    "asset_id": null
+  },
+  "oneiro": {
+   "name": "Ονειροκρίτης Σήμερα",
+   "time": "08:30",
+   "tz": "Europe/Athens",
+   "url": null,
+   "asset_id": null,
+   "status": "not created (FB page limit 13/12/2026)"
   }
  }
 }

@@ -7,7 +7,7 @@ Usage: python3 -I make_reel.py spec.json out.mp4
 
 spec.json:
 {
-  "page": "barcart" | "stoic" | "houston" | "greece",
+  "page": "barcart" | "stoic" | "houston" | "greece" | "oneiro",
   "look": 0,                      (optional, 0-2: alternates colours/layout so posts don't all look the same)
   "scenes": [
     {"type": "title",  "kicker": "TONIGHT'S COCKTAIL", "title": "Negroni", "sub": "Bitter · Stirred · Classic"},
@@ -22,7 +22,7 @@ spec.json:
 Each scene stays ~4-6 s (longer for long text). Vertical 1080x1920, 30 fps, with royalty-free
 music generated here (different mood per page). Output stays well under 3.7 MB.
 """
-import json, os, subprocess, sys, tempfile
+import json, os, subprocess, sys, tempfile, unicodedata
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 W, H = 1080, 1920
@@ -69,6 +69,15 @@ PAGES = {
         ],
         "music": "upbeat",
     },
+    "oneiro": {
+        "brand": "Ο Ν Ε Ι Ρ Ο Κ Ρ Ι Τ Η Σ   Σ Η Μ Ε Ρ Α",
+        "looks": [
+            ((22, 18, 52), (8, 6, 22), (70, 56, 140), (240, 234, 255), (226, 190, 110), (180, 170, 214), SERIF),
+            ((10, 28, 52), (4, 10, 22), (40, 80, 140), (232, 240, 255), (240, 200, 120), (160, 180, 210), LORA),
+            ((40, 14, 44), (14, 5, 16), (120, 50, 120), (250, 236, 248), (236, 186, 120), (200, 170, 196), SERIF),
+        ],
+        "music": "dream",
+    },
     "greece": {
         "brand": "G R E E C E   E V E R Y   M O R N I N G",
         "looks": [
@@ -93,6 +102,10 @@ MUSIC = {
     "upbeat": ("0.06*sin(2*PI*164.81*t)+0.05*sin(2*PI*207.65*t)+0.05*sin(2*PI*246.94*t)"
                "+0.08*sin(2*PI*82.41*t)*(0.5+0.5*cos(2*PI*2*t))"
                "+0.04*sin(2*PI*329.63*t)*(0.5+0.5*sin(2*PI*4*t))"),
+    # soft, floating night pad in F (dreams)
+    "dream": ("0.07*sin(2*PI*87.31*t)+0.05*sin(2*PI*174.61*t)+0.05*sin(2*PI*220*t)"
+              "+0.04*sin(2*PI*261.63*t)*(0.5+0.5*sin(2*PI*0.09*t))+0.035*sin(2*PI*329.63*t)*(0.5+0.5*sin(2*PI*0.06*t+2))"
+              "+0.02*sin(2*PI*523.25*t)*(0.5+0.5*sin(2*PI*0.25*t))"),
     # airy Aegean feel in G (Mixolydian colour)
     "aegean": ("0.07*sin(2*PI*196*t)+0.05*sin(2*PI*246.94*t)+0.05*sin(2*PI*293.66*t)"
                "+0.04*sin(2*PI*349.23*t)*(0.5+0.5*sin(2*PI*0.12*t))+0.05*sin(2*PI*98*t)*(0.6+0.4*cos(2*PI*0.5*t))"),
@@ -103,8 +116,13 @@ def F(path, size):
     return ImageFont.truetype(path, size)
 
 
+def caps(s):
+    # κεφαλαία χωρίς τόνους (ελληνικά σωστά: ΟΝΕΙΡΟΚΡΙΤΗΣ, όχι ΟΝΕΙΡΟΚΡΊΤΗΣ)
+    return "".join(c for c in unicodedata.normalize("NFD", s.upper()) if unicodedata.category(c) != "Mn")
+
+
 def spaced(s):
-    return "  ".join(" ".join(w) for w in s.upper().split())
+    return "  ".join(" ".join(w) for w in caps(s).split())
 
 
 class Canvas:
