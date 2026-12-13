@@ -196,7 +196,8 @@ def draw_scene(sc, look, brand):
     elif t in ("list", "steps"):
         y = c.kicker(sc.get("kicker", ""))
         items = sc["items"]
-        f = c.fit([("0. " if t == "steps" else "") + i for i in items], SANS, 64, 880)
+        # text starts at x=170 (list) / x=190 (steps): keep the same ~110px margin on the right
+        f = c.fit(items, SANS, 64, 780 if t == "steps" else 800)
         gap = int(f.size * 2.0)
         y = max(y + 60, int(960 - len(items) * gap / 2))
         for i, it in enumerate(items):

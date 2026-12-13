@@ -35,6 +35,26 @@
    "item": "Φιλοξενία",
    "scheduled": null,
    "note": "δείγμα, δεν ανέβηκε"
+  },
+  {
+   "date": "2026-12-13",
+   "page": "barcart",
+   "format": "recipe",
+   "look": 1,
+   "item": "Whiskey Sour",
+   "scheduled": "2026-12-13 23:00 Athens",
+   "invites": 0,
+   "note": "IBA spec; 'Please enjoy responsibly' this week"
+  },
+  {
+   "date": "2026-12-14",
+   "page": "barcart",
+   "format": "3-ingredient classic",
+   "look": 2,
+   "item": "Daiquiri",
+   "scheduled": "2026-12-14 23:00 Athens",
+   "invites": 0,
+   "note": "IBA spec; invites 0: page has no reactions yet (0 followers)"
   }
  ]
 }
