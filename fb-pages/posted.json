@@ -65,6 +65,26 @@
    "scheduled": "2026-12-14 15:00 Athens",
    "invites": 0,
    "note": "first real stoic Reel; today's 15:00 slot had passed when run started (15:53); invites 0: page has only 2 profile/cover photo posts, no reactions"
+  },
+  {
+   "date": "2026-12-13",
+   "page": "houston",
+   "format": "Houston numbers",
+   "look": 1,
+   "item": "Astrodome opening 9 Apr 1965 (Astros 2-1 Yankees exhibition, 12 inn.; first major artificial turf) — Wikipedia + Houston Chronicle",
+   "scheduled": "2026-12-13 17:30 Houston = 2026-12-14 01:30 Athens",
+   "invites": 0,
+   "note": "first real houston Reel; asset id saved"
+  },
+  {
+   "date": "2026-12-14",
+   "page": "houston",
+   "format": "This or that",
+   "look": 2,
+   "item": "Inside/outside the Loop · breakfast tacos/kolaches · Hermann Park/Buffalo Bayou Park",
+   "scheduled": "2026-12-14 17:30 Houston = 2026-12-15 01:30 Athens",
+   "invites": 0,
+   "note": "invites 0: page has 0 followers and no reactions on its posts yet"
   }
  ]
 }
