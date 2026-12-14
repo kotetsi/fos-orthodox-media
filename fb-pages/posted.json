@@ -125,6 +125,16 @@
    "scheduled": "2026-12-15 17:30 Houston = 2026-12-16 01:30 Athens",
    "invites": 0,
    "note": "verified in scheduled list once; invites 0: 0 reactions on page posts (Astrodome Reel 134 views, 0 reactions); acreage left out (Wikipedia 1,756 vs TSHA 1,175)"
+  },
+  {
+   "date": "2026-12-15",
+   "page": "greece",
+   "format": "Today in Greece",
+   "look": 2,
+   "item": "Name day Agios Eleftherios & Anthia (Eleftherios/Lefteris, Eleftheria/Ria, Anthi/Anthia; ελευθερία = freedom)",
+   "scheduled": "2026-12-15 17:00 Athens",
+   "invites": 0,
+   "note": "checked: orthodoxianewsagency.gr + greekcitytimes.com (bishop of Illyricum at 20, mother Anthia), naftemporiki.gr (names); ελευθερία: Wiktionary/kaikki + Middle Liddell (ἐλεύθερος). invites 0: no reactions on page posts. Fixed look 2 title font (Lora lacks Greek glyphs → Pagella)."
   }
  ]
 }
