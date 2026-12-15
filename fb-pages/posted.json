@@ -135,6 +135,16 @@
    "scheduled": "2026-12-15 17:00 Athens",
    "invites": 0,
    "note": "checked: orthodoxianewsagency.gr + greekcitytimes.com (bishop of Illyricum at 20, mother Anthia), naftemporiki.gr (names); ελευθερία: Wiktionary/kaikki + Middle Liddell (ἐλεύθερος). invites 0: no reactions on page posts. Fixed look 2 title font (Lora lacks Greek glyphs → Pagella)."
+  },
+  {
+   "date": "2026-12-16",
+   "page": "barcart",
+   "format": "Fix-it tip",
+   "look": 1,
+   "item": "Shaking vs stirring (juice/cream/egg white = shake; clear, spirit-forward = stir; never shake fizz)",
+   "scheduled": "2026-12-16 23:00 Athens",
+   "invites": 0,
+   "note": "checked: Difford's Guide + VinePair + MasterClass; 'Please enjoy responsibly' this week; verified in scheduled list once; invites 0: no reactions yet (Daiquiri 78 views, Whiskey Sour 81). Thumbnail: pick the title frame (the default is the black fade-in)"
   }
  ]
 }
