@@ -185,6 +185,16 @@
    "scheduled": "2026-12-17 23:00 Athens",
    "invites": 0,
    "note": "IBA spec (50 ml vodka, 30 ml Kahlúa, 10 ml sugar syrup, 1 strong espresso; shake, strain, 3 coffee beans); verified in scheduled list once; invites 0: Business Suite shows 0 interactions on all posts (Old Fashioned 40 views, Daiquiri 80, Whiskey Sour 81)"
+  },
+  {
+   "date": "2026-12-17",
+   "page": "stoic",
+   "format": "Question of the day",
+   "look": 1,
+   "item": "Marcus Aurelius, Meditations 6.6 (\"The best way of avenging thyself is not to become like the wrong-doer.\"), tr. George Long",
+   "scheduled": "2026-12-17 15:00 Athens",
+   "invites": 0,
+   "note": "verified on Project Gutenberg #15877 and #6920 (both print [the wrong-doer] in the translator's brackets; brackets dropped on screen); verified in scheduled list once; invites 0: Business Suite shows 0 interactions on all posts (14/12 Reel 30 views, 15/12 Reel 13)"
   }
  ]
 }
