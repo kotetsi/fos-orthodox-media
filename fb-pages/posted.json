@@ -236,6 +236,25 @@
    "invites": 0,
    "note": "verified word for word on Perseus (perseus-eng3) and Project Gutenberg #10661; verified in scheduled list once; invites 0: Business Suite shows 0 net interactions on all posts (14/12 Reel 30 views, 15/12 17, 16/12 4)"
   },
-  {"date": "2026-12-18", "page": "houston", "format": "This or that", "look": 0, "item": "Food edition: brisket/fajitas · crawfish/Gulf shrimp + Ninfa Laurenzo's 10-table restaurant at the family tortilla factory on Navigation, 1973", "scheduled": "2026-12-18 17:30 Houston = 2026-12-19 01:30 Athens", "invites": 1, "note": "checked: Wikipedia (Ninfa's, Ninfa Laurenzo) + TSHA Handbook (Ninfa's Mexican Restaurants); verified in scheduled list once; invites 1: Ship Channel Reel 202 views, 1 like. To open the reactions list as the page: click the views count under the post, then the blue reaction icon at the bottom right of the preview (clicking the number next to the thumb likes the post)"}
+  {
+   "date": "2026-12-18",
+   "page": "houston",
+   "format": "This or that",
+   "look": 0,
+   "item": "Food edition: brisket/fajitas · crawfish/Gulf shrimp + Ninfa Laurenzo's 10-table restaurant at the family tortilla factory on Navigation, 1973",
+   "scheduled": "2026-12-18 17:30 Houston = 2026-12-19 01:30 Athens",
+   "invites": 1,
+   "note": "checked: Wikipedia (Ninfa's, Ninfa Laurenzo) + TSHA Handbook (Ninfa's Mexican Restaurants); verified in scheduled list once; invites 1: Ship Channel Reel 202 views, 1 like. To open the reactions list as the page: click the views count under the post, then the blue reaction icon at the bottom right of the preview (clicking the number next to the thumb likes the post)"
+  },
+  {
+   "date": "2026-12-18",
+   "page": "greece",
+   "format": "Greek word of the day",
+   "look": 2,
+   "item": "Νόστιμο (tasty < νόστος, homecoming; nostalgia = nóstos + álgos; Odyssey νόστιμον ἦμαρ)",
+   "scheduled": "2026-12-18 17:00 Athens",
+   "invites": 0,
+   "note": "checked: Wiktionary (νόστιμος, νόστος) + LSJ (νόστιμος, νόστος); nostalgia: Etymonline; verified in scheduled list once; invites 0: Business Suite shows 0 net interactions on all posts (16/12 Reel 134 views, 15/12 234, 14/12 210)"
+  }
  ]
 }
